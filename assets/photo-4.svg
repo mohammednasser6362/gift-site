@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="بالونات">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#1f0710"/>
+      <stop offset="55%" stop-color="#430f22"/>
+      <stop offset="100%" stop-color="#14050b"/>
+    </linearGradient>
+    <linearGradient id="b1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffc3d5"/>
+      <stop offset="100%" stop-color="#ff5f8d"/>
+    </linearGradient>
+    <linearGradient id="b2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe3ea"/>
+      <stop offset="100%" stop-color="#f07f9f"/>
+    </linearGradient>
+    <linearGradient id="b3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffb0c6"/>
+      <stop offset="100%" stop-color="#c62a58"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg4)"/>
+
+  <g fill="#fff2f6">
+    <circle cx="120" cy="130" r="2.6" opacity="0.65"/>
+    <circle cx="700" cy="90" r="2.2" opacity="0.5"/>
+    <circle cx="250" cy="86" r="2" opacity="0.5"/>
+    <circle cx="640" cy="270" r="2.4" opacity="0.55"/>
+    <circle cx="90" cy="330" r="2" opacity="0.45"/>
+    <circle cx="470" cy="120" r="2.2" opacity="0.45"/>
+  </g>
+
+  <!-- خيوط -->
+  <g fill="none" stroke="#ffd3e0" stroke-width="4" opacity="0.5">
+    <path d="M300 430 c26 90 -18 130 6 210"/>
+    <path d="M420 372 c-24 96 22 140 -4 226"/>
+    <path d="M540 450 c22 86 -20 122 2 190"/>
+  </g>
+
+  <!-- بالون 1 -->
+  <g>
+    <ellipse cx="300" cy="330" rx="72" ry="90" fill="url(#b1)"/>
+    <path d="M300 420 l-14 22 h28 Z" fill="#ff5f8d"/>
+    <ellipse cx="276" cy="292" rx="16" ry="26" fill="#fff" opacity="0.35"/>
+  </g>
+
+  <!-- بالون 2 -->
+  <g>
+    <ellipse cx="420" cy="270" rx="82" ry="102" fill="url(#b2)"/>
+    <path d="M420 372 l-15 24 h30 Z" fill="#f07f9f"/>
+    <ellipse cx="392" cy="226" rx="18" ry="30" fill="#fff" opacity="0.35"/>
+  </g>
+
+  <!-- بالون 3 -->
+  <g>
+    <ellipse cx="540" cy="350" rx="66" ry="84" fill="url(#b3)"/>
+    <path d="M540 434 l-13 21 h26 Z" fill="#c62a58"/>
+    <ellipse cx="518" cy="312" rx="14" ry="24" fill="#fff" opacity="0.3"/>
+  </g>
+
+  <g transform="translate(420,640) scale(1.15)" opacity="0.9">
+    <path d="M0 20 C-12 6 -34 0 -34 -18 C-34 -34 -14 -40 0 -26 C14 -40 34 -34 34 -18 C34 0 12 6 0 20 Z" fill="#ff5f8d" opacity="0.55"/>
+  </g>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="قلب متوهج">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#20070f"/>
+      <stop offset="50%" stop-color="#3d0d1e"/>
+      <stop offset="100%" stop-color="#12050b"/>
+    </linearGradient>
+    <filter id="soft2" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+    <filter id="soft3" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <radialGradient id="core2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ff8fb1" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#ff5f8d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg2)"/>
+
+  <g fill="#ff5f8d">
+    <circle cx="150" cy="180" r="46" opacity="0.16" filter="url(#soft2)"/>
+    <circle cx="660" cy="240" r="60" opacity="0.14" filter="url(#soft2)"/>
+    <circle cx="220" cy="620" r="52" opacity="0.13" filter="url(#soft2)"/>
+    <circle cx="620" cy="640" r="40" opacity="0.15" filter="url(#soft2)"/>
+    <circle cx="400" cy="120" r="34" opacity="0.12" filter="url(#soft2)"/>
+  </g>
+
+  <circle cx="400" cy="400" r="230" fill="url(#core2)"/>
+
+  <path d="M400 585 C205 455 218 275 330 275 C376 275 400 305 400 305 C400 305 424 275 470 275 C582 275 595 455 400 585 Z"
+        fill="#ff5f8d" opacity="0.35" filter="url(#soft3)"/>
+  <path d="M400 585 C205 455 218 275 330 275 C376 275 400 305 400 305 C400 305 424 275 470 275 C582 275 595 455 400 585 Z"
+        fill="none" stroke="#ffb3c9" stroke-width="9" stroke-linejoin="round"/>
+
+  <g fill="#fff3f7">
+    <circle cx="196" cy="392" r="3" opacity="0.7"/>
+    <circle cx="612" cy="452" r="2.6" opacity="0.6"/>
+    <circle cx="520" cy="150" r="2.4" opacity="0.5"/>
+    <circle cx="286" cy="126" r="2.2" opacity="0.5"/>
+  </g>
+</svg>

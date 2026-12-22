@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="فنجانين قهوة">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#240811"/>
+      <stop offset="60%" stop-color="#3a0c1c"/>
+      <stop offset="100%" stop-color="#15060c"/>
+    </linearGradient>
+    <linearGradient id="cup3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffdfe8"/>
+      <stop offset="100%" stop-color="#ffb9cd"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg3)"/>
+
+  <g fill="#fff0f5">
+    <circle cx="150" cy="150" r="2.6" opacity="0.6"/>
+    <circle cx="660" cy="120" r="2.2" opacity="0.5"/>
+    <circle cx="250" cy="260" r="2" opacity="0.45"/>
+    <circle cx="600" cy="300" r="2.4" opacity="0.5"/>
+  </g>
+
+  <path d="M0 600 H800 V800 H0 Z" fill="#0e0409"/>
+  <path d="M0 600 Q400 566 800 600 V640 H0 Z" fill="#1a0710"/>
+
+  <!-- فنجان شمال -->
+  <g>
+    <ellipse cx="292" cy="596" rx="118" ry="26" fill="#0b0308" opacity="0.8"/>
+    <path d="M200 470 h184 a14 14 0 0 1 14 14 v46 a92 92 0 0 1 -92 92 h-28 a92 92 0 0 1 -92 -92 v-46 a14 14 0 0 1 14 -14 Z" fill="url(#cup3)"/>
+    <path d="M398 500 c46 0 46 62 0 62" fill="none" stroke="#ffb9cd" stroke-width="12" stroke-linecap="round"/>
+    <ellipse cx="292" cy="472" rx="92" ry="18" fill="#5d1526"/>
+  </g>
+
+  <!-- فنجان يمين -->
+  <g>
+    <ellipse cx="512" cy="596" rx="118" ry="26" fill="#0b0308" opacity="0.8"/>
+    <path d="M420 470 h184 a14 14 0 0 1 14 14 v46 a92 92 0 0 1 -92 92 h-28 a92 92 0 0 1 -92 -92 v-46 a14 14 0 0 1 14 -14 Z" fill="url(#cup3)"/>
+    <path d="M420 500 c-46 0 -46 62 0 62" fill="none" stroke="#ffb9cd" stroke-width="12" stroke-linecap="round"/>
+    <ellipse cx="512" cy="472" rx="92" ry="18" fill="#5d1526"/>
+  </g>
+
+  <!-- بخار على شكل قلوب -->
+  <g fill="none" stroke="#ff9fbb" stroke-width="7" stroke-linecap="round" opacity="0.55">
+    <path d="M292 430 c-26 -34 22 -46 0 -78 c-20 -30 18 -40 0 -68"/>
+    <path d="M512 430 c-26 -34 22 -46 0 -78 c-20 -30 18 -40 0 -68"/>
+  </g>
+
+  <g fill="#ff5f8d" opacity="0.9">
+    <path d="M292 208 c-8 -10 -26 -6 -26 8 c0 12 14 20 26 30 c12 -10 26 -18 26 -30 c0 -14 -18 -18 -26 -8 Z"/>
+    <path d="M512 208 c-8 -10 -26 -6 -26 8 c0 12 14 20 26 30 c12 -10 26 -18 26 -30 c0 -14 -18 -18 -26 -8 Z" opacity="0.75"/>
+  </g>
+</svg>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#120609" />
+  <title>هدية</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="locked">
+
+  <!-- خلفية القلوب والنجوم اللي بتتحرك -->
+  <div class="bg" id="bg" aria-hidden="true"></div>
+
+  <!-- ===== 1) بوابة الباسورد ===== -->
+  <section class="gate" id="gate">
+    <div class="gate-card" id="gate-card">
+      <div class="gate-heart" aria-hidden="true">&#9829;&#65038;</div>
+      <h1 class="gate-title">هدية خاصة</h1>
+      <p class="gate-sub">اكتب الباسورد عشان تفتح</p>
+      <form class="gate-form" id="gate-form" autocomplete="off">
+        <input class="gate-input" id="gate-input" type="password" inputmode="text"
+               placeholder="الباسورد" aria-label="الباسورد" autocomplete="off" />
+        <button class="gate-btn" type="submit">افتح</button>
+      </form>
+      <p class="gate-msg" id="gate-msg" role="status" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <!-- ===== الموقع بعد ما الباسورد يتفتح ===== -->
+  <main class="site" id="site" hidden>
+
+    <!-- 2) الهيرو -->
+    <header class="hero">
+      <p class="hero-kicker">هدية من القلب</p>
+      <h1 class="hero-title">
+        <span class="hero-name" id="name-him"></span>
+        <span class="hero-heart" aria-hidden="true">&#9829;&#65038;</span>
+        <span class="hero-name" id="name-her"></span>
+      </h1>
+
+      <button class="heart-card" id="heart-btn" type="button" aria-controls="rest">
+        <span class="heart-card-glow" aria-hidden="true"></span>
+        <span class="heart-card-icon" aria-hidden="true">&#9829;&#65038;</span>
+        <span class="heart-card-hint" id="heart-hint">اضغط على القلب لتفتح الرسالة</span>
+      </button>
+    </header>
+
+    <!-- اللي بيفتح بعد الضغط على القلب -->
+    <div class="rest" id="rest">
+
+      <!-- 3) العداد -->
+      <section class="section reveal" id="counter-section">
+        <h2 class="section-title" id="counter-title">منذ أن بدأت القصة</h2>
+        <div class="counter">
+          <div class="counter-row counter-row-top">
+            <div class="unit"><span class="num" id="c-years">0</span><span class="lbl">سنوات</span></div>
+            <div class="unit"><span class="num" id="c-months">0</span><span class="lbl">شهور</span></div>
+            <div class="unit"><span class="num" id="c-days">0</span><span class="lbl">أيام</span></div>
+          </div>
+          <div class="counter-row counter-row-bottom">
+            <div class="unit"><span class="num num-sm" id="c-hours">00</span><span class="lbl">ساعات</span></div>
+            <div class="unit"><span class="num num-sm" id="c-mins">00</span><span class="lbl">دقايق</span></div>
+            <div class="unit"><span class="num num-sm" id="c-secs">00</span><span class="lbl">ثواني</span></div>
+          </div>
+        </div>
+        <p class="counter-note" id="counter-note"></p>
+      </section>
+
+      <!-- 4) الأغنية -->
+      <section class="section reveal">
+        <div class="player" id="player">
+          <button class="play-btn" id="play-btn" type="button" aria-label="تشغيل الأغنية">
+            <span id="play-icon" aria-hidden="true">&#9654;&#65038;</span>
+          </button>
+          <div class="track">
+            <span class="track-title" id="track-title"></span>
+            <span class="track-sub" id="track-sub">أغنية القصة</span>
+          </div>
+          <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        </div>
+        <audio id="audio" preload="none"></audio>
+      </section>
+
+      <!-- 5) ثلاث كروت -->
+      <section class="section reveal">
+        <div class="cards">
+          <div class="card">
+            <span class="card-emoji" aria-hidden="true">&#127873;</span>
+            <p class="card-text">هفضل سندك في كل وقت</p>
+          </div>
+          <div class="card">
+            <span class="card-emoji" aria-hidden="true">&#128276;</span>
+            <p class="card-text">هكون دايماً أضحكك</p>
+          </div>
+          <div class="card">
+            <span class="card-emoji card-emoji-inf" aria-hidden="true">&#8734;</span>
+            <p class="card-text">حبنا مش نهاية.. وعد</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6) ألبوم الصور -->
+      <section class="section reveal">
+        <h2 class="section-title">صورنا</h2>
+        <div class="gallery" id="gallery"></div>
+      </section>
+
+      <!-- 7) الرسالة -->
+      <section class="section reveal">
+        <h2 class="section-title">رسالة ليك</h2>
+        <div class="letter" id="letter"></div>
+      </section>
+
+      <!-- 8) الفوتر -->
+      <footer class="footer reveal">
+        <p class="footer-name" id="footer-name"></p>
+        <a class="footer-cta" id="footer-cta" href="#" target="_blank" rel="noopener">اعمل هدية زيها</a>
+      </footer>
+
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

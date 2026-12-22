@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img" aria-label="اتنين تحت القمر">
+  <defs>
+    <linearGradient id="sky1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2a0a16"/>
+      <stop offset="55%" stop-color="#4d1126"/>
+      <stop offset="100%" stop-color="#16060d"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffd9e4" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ffd9e4" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#sky1)"/>
+
+  <circle cx="565" cy="200" r="195" fill="url(#glow1)"/>
+  <circle cx="565" cy="200" r="78" fill="#ffe9f0" opacity="0.9"/>
+
+  <g fill="#fff0f5">
+    <circle cx="132" cy="118" r="3.2" opacity="0.85"/>
+    <circle cx="212" cy="196" r="2.2" opacity="0.6"/>
+    <circle cx="88" cy="248" r="2.6" opacity="0.7"/>
+    <circle cx="318" cy="104" r="2" opacity="0.55"/>
+    <circle cx="708" cy="330" r="2.6" opacity="0.6"/>
+    <circle cx="668" cy="118" r="2.2" opacity="0.5"/>
+    <circle cx="470" cy="88" r="2.4" opacity="0.6"/>
+    <circle cx="176" cy="368" r="2" opacity="0.45"/>
+  </g>
+
+  <path d="M0 655 Q400 596 800 655 V800 H0 Z" fill="#10050b"/>
+  <path d="M0 700 Q400 648 800 700 V800 H0 Z" fill="#0c0409"/>
+
+  <g fill="#0a0308">
+    <circle cx="358" cy="506" r="46"/>
+    <path d="M294 700 C294 592 318 553 358 553 C398 553 422 592 422 700 Z"/>
+    <circle cx="452" cy="524" r="42"/>
+    <path d="M392 700 C392 602 414 567 452 567 C490 567 512 602 512 700 Z"/>
+  </g>
+
+  <g transform="translate(406,452) scale(0.62)" opacity="0.95">
+    <path d="M0 20 C-12 6 -34 0 -34 -18 C-34 -34 -14 -40 0 -26 C14 -40 34 -34 34 -18 C34 0 12 6 0 20 Z" fill="#ff5f8d"/>
+  </g>
+</svg>
